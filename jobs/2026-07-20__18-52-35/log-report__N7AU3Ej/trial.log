@@ -1,0 +1,17 @@
+Skipping image OS validation for hb__4b82b86091ef7225aa3f93935b81f98b: docker inspect returned 1
+Collecting main service artifacts
+Failed to download artifact '/app/report.json' from service 'main' (best-effort)
+Traceback (most recent call last):
+  File "/home/aditi/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/artifact_handler.py", line 330, in _download_artifact
+    await source_env.service_download_file(
+  File "/home/aditi/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 1052, in service_download_file
+    await self.download_file(source_path, target_path)
+  File "/home/aditi/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 1037, in download_file
+    await self._platform.download_file(source_path, target_path)
+  File "/home/aditi/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker_unix.py", line 185, in download_file
+    await self._env._run_docker_compose_command(
+  File "/home/aditi/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 656, in _run_docker_compose_command
+    raise RuntimeError(
+RuntimeError: Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__n7au3ej__env --project-directory /mnt/c/Users/aditi/Downloads/fix-task-broken/log-report/environment -f /tmp/tmphkwpzdqe/log-report__N7AU3Ej__env-docker-compose-resources.json -f /home/aditi/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /tmp/tmpeoxj28oy/docker-compose-environment.json -f /tmp/tmptsz_7hzw/docker-compose-mounts.json cp main:/app/report.json jobs/2026-07-20__18-52-35/log-report__N7AU3Ej/artifacts/app/report.json. Return code: 1. Stdout:  log-report__n7au3ej__env-main-1 Copying log-report__n7au3ej__env-main-1:/app/report.json to jobs/2026-07-20__18-52-35/log-report__N7AU3Ej/artifacts/app/report.json
+Error response from daemon: Could not find the file /app/report.json in container fdee407cf4d8f249b3a5f1e4ce55c85679599e396bb44955a48899439df9fdc6
+. Stderr: None. 

@@ -1,0 +1,13 @@
+{
+    "job_name": "2026-07-20__18-41-15",
+    "debug": true,
+    "environment": {
+        "type": "docker",
+        "force_build": true
+    },
+    "tasks": [
+        {
+            "path": "/mnt/c/Users/aditi/Downloads/fix-task-broken/log-report"
+        }
+    ]
+}

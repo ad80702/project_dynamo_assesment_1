@@ -1,0 +1,13 @@
+{
+    "job_name": "2026-07-20__18-03-37",
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "/mnt/c/Users/aditi/Downloads/fix-task-broken/log-report"
+        }
+    ]
+}

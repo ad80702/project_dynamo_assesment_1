@@ -1,0 +1,17 @@
+Skipping image OS validation for hb__4b82b86091ef7225aa3f93935b81f98b: docker inspect returned 1
+Collecting main service artifacts
+Failed to download artifact '/app/report.json' from service 'main' (best-effort)
+Traceback (most recent call last):
+  File "/home/aditi/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/artifact_handler.py", line 330, in _download_artifact
+    await source_env.service_download_file(
+  File "/home/aditi/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 1052, in service_download_file
+    await self.download_file(source_path, target_path)
+  File "/home/aditi/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 1037, in download_file
+    await self._platform.download_file(source_path, target_path)
+  File "/home/aditi/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker_unix.py", line 185, in download_file
+    await self._env._run_docker_compose_command(
+  File "/home/aditi/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 656, in _run_docker_compose_command
+    raise RuntimeError(
+RuntimeError: Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__byzi9r6__env --project-directory /mnt/c/Users/aditi/Downloads/fix-task-broken/log-report/environment -f /tmp/tmpnvv05udg/log-report__ByZi9R6__env-docker-compose-resources.json -f /home/aditi/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /tmp/tmp4yomfv00/docker-compose-environment.json -f /tmp/tmpr86ltj2i/docker-compose-mounts.json cp main:/app/report.json jobs/2026-07-20__21-09-31/log-report__ByZi9R6/artifacts/app/report.json. Return code: 1. Stdout:  log-report__byzi9r6__env-main-1 Copying log-report__byzi9r6__env-main-1:/app/report.json to jobs/2026-07-20__21-09-31/log-report__ByZi9R6/artifacts/app/report.json
+Error response from daemon: Could not find the file /app/report.json in container 25dab7d31b62ed205ca851c5fe97396ebbec21b60190d7fb3ad581d197ccd66b
+. Stderr: None. 

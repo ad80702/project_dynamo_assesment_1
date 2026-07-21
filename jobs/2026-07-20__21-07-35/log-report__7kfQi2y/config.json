@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "/mnt/c/Users/aditi/Downloads/fix-task-broken/log-report"
+    },
+    "trial_name": "log-report__7kfQi2y",
+    "trials_dir": "jobs/2026-07-20__21-07-35",
+    "environment": {
+        "type": "docker",
+        "force_build": true
+    },
+    "job_id": "79d38dfd-5cf9-4249-9b2e-9e88a513ba85"
+}
